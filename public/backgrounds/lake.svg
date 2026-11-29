@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+  <defs>
+    <linearGradient id="lakeSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#283238" />
+      <stop offset="45%" stop-color="#3b4850" />
+      <stop offset="70%" stop-color="#556570" />
+      <stop offset="100%" stop-color="#46545c" />
+    </linearGradient>
+    <linearGradient id="mistLake" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c4d3dc" stop-opacity="0" />
+      <stop offset="50%" stop-color="#dbe6ed" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#c4d3dc" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#323e44" />
+      <stop offset="30%" stop-color="#242c31" />
+      <stop offset="100%" stop-color="#141a1d" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1440" height="900" fill="url(#lakeSky)" />
+
+  <!-- Moon / Pale Sun -->
+  <circle cx="720" cy="240" r="60" fill="#e8edf2" opacity="0.3" />
+
+  <!-- Far misty mountain peaks -->
+  <polygon points="120,530 320,310 520,530" fill="#2d383f" opacity="0.6" />
+  <polygon points="460,540 680,270 900,540" fill="#263036" opacity="0.75" />
+  <polygon points="820,530 1060,290 1300,530" fill="#2b353c" opacity="0.65" />
+  <polygon points="1180,540 1360,360 1540,540" fill="#283238" opacity="0.5" />
+
+  <!-- Mountain fog band -->
+  <rect y="440" width="1440" height="110" fill="url(#mistLake)" />
+
+  <!-- Shoreline trees and ridges -->
+  <polygon points="0,580 80,430 160,580" fill="#1c2428" />
+  <polygon points="120,590 200,410 280,590" fill="#182024" />
+  <polygon points="240,580 300,450 360,580" fill="#1e272b" />
+  
+  <polygon points="1100,580 1170,440 1240,580" fill="#1e272b" />
+  <polygon points="1200,590 1290,400 1380,590" fill="#182024" />
+  <polygon points="1320,580 1400,430 1480,580" fill="#1c2428" />
+
+  <!-- Shoreline ground -->
+  <path d="M0,560 Q340,530 720,550 T1440,540 L1440,580 L0,580 Z" fill="#151b1e" />
+
+  <!-- Lake surface -->
+  <rect y="570" width="1440" height="330" fill="url(#water)" />
+
+  <!-- Mountain reflection on lake -->
+  <polygon points="480,570 680,760 880,570" fill="#212a2f" opacity="0.4" />
+
+  <!-- Lake fog -->
+  <rect y="560" width="1440" height="90" fill="url(#mistLake)" opacity="0.6" />
+
+  <!-- Subtle water ripple lines -->
+  <g stroke="#6e828f" stroke-width="1.2" opacity="0.35" stroke-linecap="round">
+    <line x1="240" y1="620" x2="380" y2="620" />
+    <line x1="560" y1="640" x2="880" y2="640" />
+    <line x1="420" y1="670" x2="620" y2="670" />
+    <line x1="780" y1="680" x2="1040" y2="680" />
+    <line x1="310" y1="720" x2="520" y2="720" />
+    <line x1="680" y1="730" x2="920" y2="730" />
+    <line x1="140" y1="770" x2="440" y2="770" />
+    <line x1="880" y1="780" x2="1200" y2="780" />
+    <line x1="520" y1="830" x2="880" y2="830" />
+  </g>
+</svg>

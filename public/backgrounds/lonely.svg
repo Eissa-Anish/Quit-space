@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+  <defs>
+    <!-- Deep twilight and comforting night sky -->
+    <linearGradient id="twilightSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121026" />
+      <stop offset="30%" stop-color="#1e1b3d" />
+      <stop offset="60%" stop-color="#312a58" />
+      <stop offset="85%" stop-color="#4a3e75" />
+      <stop offset="100%" stop-color="#64558e" />
+    </linearGradient>
+
+    <!-- Gentle crescent moon glow -->
+    <radialGradient id="moonGlow" cx="28%" cy="22%" r="35%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8" />
+      <stop offset="25%" stop-color="#ede9fe" stop-opacity="0.4" />
+      <stop offset="60%" stop-color="#c4b5fd" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Warm welcoming light accent on horizon (reassuring warmth) -->
+    <radialGradient id="warmBeacon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbeb" stop-opacity="1" />
+      <stop offset="20%" stop-color="#fef3c7" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.45" />
+      <stop offset="85%" stop-color="#d97706" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Twilight mountain ridge -->
+    <linearGradient id="twilightRidgeBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#382e54" />
+      <stop offset="100%" stop-color="#211a36" />
+    </linearGradient>
+
+    <linearGradient id="twilightRidgeFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1f1833" />
+      <stop offset="100%" stop-color="#0f0c1a" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky Base -->
+  <rect width="1440" height="900" fill="url(#twilightSky)" />
+
+  <!-- Moon glow & gentle crescent -->
+  <circle cx="400" cy="190" r="110" fill="url(#moonGlow)" />
+  <g fill="#f5f3ff" opacity="0.85">
+    <path d="M390,140 A45,45 0 0,0 435,220 A38,38 0 0,1 390,140 Z" />
+  </g>
+
+  <!-- Stars (delicate, peaceful, reassuring) -->
+  <g fill="#ffffff">
+    <!-- Bright stars -->
+    <circle cx="160" cy="120" r="1.8" opacity="0.9" />
+    <circle cx="280" cy="80" r="1.5" opacity="0.8" />
+    <circle cx="580" cy="110" r="1.9" opacity="0.9" />
+    <circle cx="690" cy="70" r="1.6" opacity="0.75" />
+    <circle cx="820" cy="140" r="2" opacity="0.95" />
+    <circle cx="950" cy="90" r="1.5" opacity="0.8" />
+    <circle cx="1120" cy="130" r="1.8" opacity="0.85" />
+    <circle cx="1260" cy="70" r="2.2" opacity="0.95" />
+    <circle cx="1350" cy="160" r="1.6" opacity="0.75" />
+
+    <!-- Soft background stars -->
+    <circle cx="90" cy="220" r="1.2" opacity="0.5" />
+    <circle cx="210" cy="280" r="1" opacity="0.4" />
+    <circle cx="340" cy="250" r="1.1" opacity="0.45" />
+    <circle cx="510" cy="210" r="1.3" opacity="0.5" />
+    <circle cx="630" cy="260" r="1" opacity="0.4" />
+    <circle cx="750" cy="220" r="1.2" opacity="0.55" />
+    <circle cx="890" cy="240" r="1" opacity="0.4" />
+    <circle cx="1020" cy="200" r="1.3" opacity="0.5" />
+    <circle cx="1180" cy="260" r="1.1" opacity="0.45" />
+    <circle cx="1300" cy="230" r="1.2" opacity="0.5" />
+  </g>
+
+  <!-- Distant twilight mountain ridge -->
+  <path d="M0,560 Q360,490 720,530 T1440,500 L1440,900 L0,900 Z" fill="url(#twilightRidgeBack)" opacity="0.85" />
+
+  <!-- Mid-ground quiet horizon -->
+  <path d="M0,640 Q400,570 860,630 T1440,590 L1440,900 L0,900 Z" fill="url(#twilightRidgeFront)" />
+
+  <!-- Welcoming warm light accent in the distance (a reassuring home beacon) -->
+  <circle cx="860" cy="628" r="45" fill="url(#warmBeacon)" />
+  <circle cx="860" cy="628" r="4" fill="#ffffff" />
+  <circle cx="860" cy="628" r="8" fill="#fde68a" opacity="0.8" />
+
+  <!-- Gentle foreground ridge -->
+  <path d="M1440,680 Q1080,620 640,710 Q280,780 0,740 L0,900 L1440,900 Z" fill="#0c0915" />
+
+  <!-- Pine silhouette near the warm horizon light -->
+  <g fill="#0c0915" opacity="0.9">
+    <polygon points="815,640 820,605 825,640" />
+    <polygon points="828,642 833,612 838,642" />
+    <polygon points="885,645 890,615 895,645" />
+  </g>
+</svg>
+

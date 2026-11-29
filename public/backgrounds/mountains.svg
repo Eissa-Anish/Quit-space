@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+  <defs>
+    <!-- Soft sunrise sky: gentle morning lavender-sky into soft peach, muted amber, and warm cream -->
+    <linearGradient id="softSunriseSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c96b5" />
+      <stop offset="28%" stop-color="#a4b8cd" />
+      <stop offset="52%" stop-color="#d6b8c4" />
+      <stop offset="74%" stop-color="#f8c9b5" />
+      <stop offset="90%" stop-color="#fedebb" />
+      <stop offset="100%" stop-color="#fff4df" />
+    </linearGradient>
+
+    <!-- Gentle, diffused morning sun aura (calm, warm, reassuring) -->
+    <radialGradient id="gentleSunAura" cx="50%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="18%" stop-color="#fff2d6" stop-opacity="0.7" />
+      <stop offset="42%" stop-color="#fed7aa" stop-opacity="0.35" />
+      <stop offset="70%" stop-color="#fbb6a0" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#fbb6a0" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Morning valley mist in soft peach and cream -->
+    <linearGradient id="peachMist" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff5ea" stop-opacity="0.6" />
+      <stop offset="60%" stop-color="#fedebb" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#fedebb" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Distant gentle ridge: soft hazy lavender-peach -->
+    <linearGradient id="distGentleRidge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9a8fa8" />
+      <stop offset="100%" stop-color="#7e728d" />
+    </linearGradient>
+
+    <!-- Mid-ground ridge: soft warm muted apricot/amber -->
+    <linearGradient id="midApricotRidge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d99b7f" />
+      <stop offset="50%" stop-color="#c88365" />
+      <stop offset="100%" stop-color="#a8684d" />
+    </linearGradient>
+
+    <!-- Sunlit slope: warm peach-cream light -->
+    <linearGradient id="sunlitSlope" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8ad90" />
+      <stop offset="50%" stop-color="#c97e5d" />
+      <stop offset="100%" stop-color="#9d5b3d" />
+    </linearGradient>
+
+    <!-- Foreground calm rolling ridge: muted warm terracotta-cream, balanced & soft -->
+    <linearGradient id="foregroundGentleRidge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#91563f" />
+      <stop offset="60%" stop-color="#6f3d2a" />
+      <stop offset="100%" stop-color="#4e291b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky Base -->
+  <rect width="1440" height="900" fill="url(#softSunriseSky)" />
+
+  <!-- Gentle Sun Glow -->
+  <rect width="1440" height="900" fill="url(#gentleSunAura)" />
+  <circle cx="720" cy="485" r="70" fill="#ffffff" opacity="0.9" />
+  <circle cx="720" cy="485" r="115" fill="#fef3c7" opacity="0.4" />
+
+  <!-- Soft morning cirrus clouds -->
+  <g opacity="0.32" fill="#fffaf5">
+    <path d="M140,210 Q280,195 440,215 Q560,200 680,220 Q540,235 410,225 Q260,235 140,210 Z" />
+    <path d="M760,170 Q900,155 1060,175 Q1180,162 1300,180 Q1160,195 1020,185 Q880,195 760,170 Z" />
+  </g>
+
+  <!-- Distant calm rolling ridges (soft, non-aggressive slopes) -->
+  <path d="M0,530 Q360,460 720,500 T1440,470 L1440,900 L0,900 Z" fill="url(#distGentleRidge)" opacity="0.8" />
+
+  <!-- Valley morning mist -->
+  <rect x="0" y="460" width="1440" height="150" fill="url(#peachMist)" />
+
+  <!-- Mid-ground soft rolling hill from left -->
+  <path d="M0,600 Q400,520 860,590 T1440,570 L1440,900 L0,900 Z" fill="url(#midApricotRidge)" />
+
+  <!-- Sunlit rolling crest from right bathed in soft morning light -->
+  <path d="M1440,620 Q1080,540 640,650 Q280,720 0,690 L0,900 L1440,900 Z" fill="url(#sunlitSlope)" opacity="0.92" />
+
+  <!-- Foreground calm ridge with gentle contour -->
+  <path d="M0,730 Q380,660 880,740 Q1180,780 1440,730 L1440,900 L0,900 Z" fill="url(#foregroundGentleRidge)" />
+
+  <!-- Subtle golden morning rim lighting along the foreground crest -->
+  <path d="M0,730 Q380,660 880,740 Q1180,780 1440,730" stroke="#fed7aa" stroke-width="2" fill="none" opacity="0.65" />
+</svg>

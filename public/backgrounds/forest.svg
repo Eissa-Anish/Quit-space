@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+  <defs>
+    <linearGradient id="forestSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d4030" />
+      <stop offset="45%" stop-color="#3d5742" />
+      <stop offset="75%" stop-color="#4a634e" />
+      <stop offset="100%" stop-color="#3b4f3f" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="45%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#a4c2a8" stop-opacity="0.35" />
+      <stop offset="60%" stop-color="#3d5742" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="mist1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8cebc" stop-opacity="0" />
+      <stop offset="50%" stop-color="#c9dcce" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#b8cebc" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="treesBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#324935" />
+      <stop offset="100%" stop-color="#223325" />
+    </linearGradient>
+    <linearGradient id="treesMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#273d2a" />
+      <stop offset="100%" stop-color="#1b2a1e" />
+    </linearGradient>
+    <linearGradient id="treesFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e2e21" />
+      <stop offset="100%" stop-color="#121c14" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky background -->
+  <rect width="1440" height="900" fill="url(#forestSky)" />
+  <rect width="1440" height="900" fill="url(#sunGlow)" />
+
+  <!-- Distant mountain ridges -->
+  <path d="M0,520 Q320,440 680,490 T1440,460 L1440,900 L0,900 Z" fill="#2d4231" opacity="0.6" />
+  <path d="M0,560 Q480,490 920,540 T1440,510 L1440,900 L0,900 Z" fill="#263b2a" opacity="0.75" />
+
+  <!-- Mist layer 1 -->
+  <rect y="460" width="1440" height="150" fill="url(#mist1)" />
+
+  <!-- Background tree row (far) -->
+  <g fill="url(#treesBack)" opacity="0.85">
+    <polygon points="60,620 90,460 120,620" />
+    <polygon points="100,630 135,440 170,630" />
+    <polygon points="150,625 180,470 210,625" />
+    <polygon points="260,630 295,430 330,630" />
+    <polygon points="310,630 340,455 370,630" />
+    <polygon points="420,635 460,420 500,635" />
+    <polygon points="480,630 515,450 550,630" />
+    <polygon points="600,640 635,435 670,640" />
+    <polygon points="650,630 680,465 710,630" />
+    <polygon points="760,635 800,410 840,635" />
+    <polygon points="820,630 855,445 890,630" />
+    <polygon points="940,635 980,430 1020,635" />
+    <polygon points="1000,630 1035,460 1070,630" />
+    <polygon points="1120,635 1160,415 1200,635" />
+    <polygon points="1180,630 1215,450 1250,630" />
+    <polygon points="1300,635 1340,425 1380,635" />
+    <rect y="600" width="1440" height="300" fill="url(#treesBack)" />
+  </g>
+
+  <!-- Midground mist -->
+  <rect y="540" width="1440" height="180" fill="url(#mist1)" opacity="0.8" />
+
+  <!-- Mid tree row -->
+  <g fill="url(#treesMid)">
+    <polygon points="20,700 65,480 110,700" />
+    <polygon points="180,710 230,460 280,710" />
+    <polygon points="340,710 390,480 440,710" />
+    <polygon points="520,720 575,450 630,720" />
+    <polygon points="700,715 750,470 800,715" />
+    <polygon points="870,720 925,440 980,720" />
+    <polygon points="1050,710 1100,465 1150,710" />
+    <polygon points="1220,720 1275,450 1330,720" />
+    <polygon points="1370,710 1415,480 1460,710" />
+    <rect y="680" width="1440" height="220" fill="url(#treesMid)" />
+  </g>
+
+  <!-- Foreground canopy silhouettes -->
+  <g fill="url(#treesFront)">
+    <path d="M-40,900 L-40,600 Q30,580 80,630 T200,660 Q260,720 320,740 L320,900 Z" />
+    <path d="M1160,900 L1160,730 Q1240,680 1320,620 T1480,590 L1480,900 Z" />
+    <polygon points="0,900 35,520 70,900" />
+    <polygon points="1370,900 1410,510 1450,900" />
+    <rect y="820" width="1440" height="80" fill="url(#treesFront)" />
+  </g>
+</svg>

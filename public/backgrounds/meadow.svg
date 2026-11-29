@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+  <defs>
+    <!-- Sky gradient: serene warm azure blending down into radiant golden morning light -->
+    <linearGradient id="matureSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4f96d1" />
+      <stop offset="30%" stop-color="#7ab7e6" />
+      <stop offset="55%" stop-color="#b8ddf7" />
+      <stop offset="80%" stop-color="#faecc0" />
+      <stop offset="100%" stop-color="#fdf4d7" />
+    </linearGradient>
+
+    <!-- Broad, gentle sun atmospheric glow -->
+    <radialGradient id="sunGlowBroad" cx="72%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#fff8db" stop-opacity="0.95" />
+      <stop offset="18%" stop-color="#ffe69c" stop-opacity="0.65" />
+      <stop offset="42%" stop-color="#ffd57a" stop-opacity="0.25" />
+      <stop offset="70%" stop-color="#f8e5b0" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#f8e5b0" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Inner brilliant sun core -->
+    <radialGradient id="sunCore" cx="72%" cy="28%" r="10%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="60%" stop-color="#fffbeb" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#fed7aa" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle morning atmospheric light sweeps -->
+    <linearGradient id="lightBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7d6" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#fffbeb" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#fffbeb" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Distant hazy hills -->
+    <linearGradient id="distRidge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#93b9a5" />
+      <stop offset="100%" stop-color="#6e9680" />
+    </linearGradient>
+
+    <!-- Mid-ground sunlit meadow slope -->
+    <linearGradient id="midSlope1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#80af62" />
+      <stop offset="50%" stop-color="#609444" />
+      <stop offset="100%" stop-color="#477732" />
+    </linearGradient>
+
+    <!-- Sun-drenched rolling crest -->
+    <linearGradient id="sunlitCrest" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9fc775" />
+      <stop offset="40%" stop-color="#6f9e49" />
+      <stop offset="100%" stop-color="#45732c" />
+    </linearGradient>
+
+    <!-- Foreground rich meadow -->
+    <linearGradient id="frontMeadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#558638" />
+      <stop offset="60%" stop-color="#3b6925" />
+      <stop offset="100%" stop-color="#284e19" />
+    </linearGradient>
+
+    <!-- Valley morning mist -->
+    <linearGradient id="valleyHaze" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fdf6db" stop-opacity="0.5" />
+      <stop offset="60%" stop-color="#fbf1cb" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#fbf1cb" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky Base -->
+  <rect width="1440" height="900" fill="url(#matureSky)" />
+
+  <!-- Sun atmospheric bloom -->
+  <rect width="1440" height="900" fill="url(#sunGlowBroad)" />
+  <circle cx="1036" cy="252" r="62" fill="url(#sunCore)" />
+
+  <!-- Soft, mature cirrus clouds (natural, wispy, non-cartoon) -->
+  <g opacity="0.45" fill="#ffffff">
+    <path d="M120,180 Q240,165 380,185 Q490,170 600,190 Q480,205 350,195 Q220,205 120,180 Z" filter="blur(8px)" />
+    <path d="M480,130 Q600,118 740,132 Q840,122 930,136 Q820,146 710,138 Q580,146 480,130 Z" filter="blur(7px)" />
+    <path d="M850,210 Q980,198 1120,212 Q1240,202 1360,216 Q1220,228 1080,220 Q950,228 850,210 Z" filter="blur(10px)" />
+  </g>
+
+  <!-- Soft ambient diagonal sunlight sweep -->
+  <polygon points="980,220 1440,550 1440,780 720,280" fill="url(#lightBeam)" />
+  <polygon points="1040,240 1440,420 1440,600 860,270" fill="url(#lightBeam)" opacity="0.6" />
+
+  <!-- Distant mountain/hill horizon with atmospheric softness -->
+  <path d="M0,510 Q320,440 640,480 T1440,460 L1440,900 L0,900 Z" fill="url(#distRidge)" opacity="0.85" />
+
+  <!-- Valley morning haze -->
+  <rect x="0" y="440" width="1440" height="150" fill="url(#valleyHaze)" />
+
+  <!-- Mid-ground rolling hill from left -->
+  <path d="M0,580 Q360,490 820,570 T1440,560 L1440,900 L0,900 Z" fill="url(#midSlope1)" />
+
+  <!-- Sunlit rolling hill crest from right bathed in golden morning light -->
+  <path d="M1440,590 Q1100,510 660,630 Q300,710 0,680 L0,900 L1440,900 Z" fill="url(#sunlitCrest)" opacity="0.95" />
+
+  <!-- Foreground lush meadow sweep -->
+  <path d="M0,720 Q420,640 920,730 Q1200,770 1440,730 L1440,900 L0,900 Z" fill="url(#frontMeadow)" />
+
+  <!-- Delicate golden grass tops & soft rim lighting along foreground crest -->
+  <path d="M0,720 Q420,640 920,730 Q1200,770 1440,730" stroke="#b6d987" stroke-width="2.5" fill="none" opacity="0.6" />
+</svg>

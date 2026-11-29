@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+  <defs>
+    <!-- Soft blush and sunset rose sky -->
+    <linearGradient id="romanticSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a2f45" />
+      <stop offset="28%" stop-color="#8a4763" />
+      <stop offset="55%" stop-color="#ba667f" />
+      <stop offset="78%" stop-color="#e391a2" />
+      <stop offset="92%" stop-color="#f5c2c7" />
+      <stop offset="100%" stop-color="#fdf0ec" />
+    </linearGradient>
+
+    <!-- Tender sunset sun glow -->
+    <radialGradient id="romanticSunGlow" cx="50%" cy="56%" r="50%">
+      <stop offset="0%" stop-color="#fff5f0" stop-opacity="0.95" />
+      <stop offset="22%" stop-color="#fed7d7" stop-opacity="0.7" />
+      <stop offset="48%" stop-color="#f687b3" stop-opacity="0.3" />
+      <stop offset="75%" stop-color="#97266d" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#97266d" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Ethereal sunset haze -->
+    <linearGradient id="roseHaze" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fed7e2" stop-opacity="0.5" />
+      <stop offset="60%" stop-color="#fbb6ce" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#fbb6ce" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Distant hills: soft dusty rose/plum -->
+    <linearGradient id="distRoseHills" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8d4a66" />
+      <stop offset="100%" stop-color="#602f43" />
+    </linearGradient>
+
+    <!-- Mid-ground warm rose-tinted slope -->
+    <linearGradient id="midRoseHills" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#73384f" />
+      <stop offset="50%" stop-color="#552438" />
+      <stop offset="100%" stop-color="#3c1525" />
+    </linearGradient>
+
+    <!-- Foreground tender silhouette ridge -->
+    <linearGradient id="frontRoseRidge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3c1725" />
+      <stop offset="100%" stop-color="#210a13" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky Base -->
+  <rect width="1440" height="900" fill="url(#romanticSky)" />
+
+  <!-- Sun Glow -->
+  <rect width="1440" height="900" fill="url(#romanticSunGlow)" />
+  <circle cx="720" cy="510" r="75" fill="#ffffff" opacity="0.85" />
+  <circle cx="720" cy="510" r="130" fill="#fed7e2" opacity="0.4" />
+
+  <!-- Soft sunset clouds -->
+  <g opacity="0.38" fill="#fff5f5">
+    <path d="M180,240 Q320,225 480,245 Q600,230 720,250 Q580,265 440,255 Q290,265 180,240 Z" />
+    <path d="M780,180 Q920,165 1080,185 Q1200,172 1320,190 Q1180,205 1040,195 Q900,205 780,180 Z" />
+  </g>
+
+  <!-- Distant mountain ridge -->
+  <path d="M0,540 Q380,470 760,520 T1440,490 L1440,900 L0,900 Z" fill="url(#distRoseHills)" opacity="0.85" />
+
+  <!-- Sunset valley haze -->
+  <rect x="0" y="490" width="1440" height="150" fill="url(#roseHaze)" />
+
+  <!-- Mid-ground warm rose hill -->
+  <path d="M0,620 Q440,540 920,610 T1440,580 L1440,900 L0,900 Z" fill="url(#midRoseHills)" />
+
+  <!-- Foreground romantic slope -->
+  <path d="M1440,640 Q1060,570 600,680 Q260,750 0,720 L0,900 L1440,900 Z" fill="url(#frontRoseRidge)" />
+
+  <!-- Subtle floral / botanical silhouettes along the foreground crest -->
+  <g fill="#210a13" opacity="0.85">
+    <!-- Wild grasses and delicate stems left -->
+    <path d="M140,735 Q145,670 155,630 Q160,670 162,735 Z" />
+    <circle cx="155" cy="628" r="4" fill="#fbb6ce" opacity="0.75" />
+    <path d="M168,740 Q172,685 180,650 Q185,685 188,740 Z" />
+    <circle cx="180" cy="648" r="3.5" fill="#fbb6ce" opacity="0.75" />
+    <path d="M195,745 Q205,690 220,660 Q218,695 210,745 Z" />
+    <circle cx="220" cy="658" r="4.5" fill="#fbb6ce" opacity="0.7" />
+
+    <!-- Delicate botanical accents center -->
+    <path d="M580,685 Q585,630 595,595 Q600,635 602,685 Z" />
+    <circle cx="595" cy="593" r="4" fill="#fbb6ce" opacity="0.75" />
+    <path d="M608,690 Q615,640 625,610 Q628,645 624,690 Z" />
+    <circle cx="625" cy="608" r="3.5" fill="#fbb6ce" opacity="0.7" />
+
+    <!-- Delicate floral stems right -->
+    <path d="M1020,625 Q1025,570 1035,535 Q1040,575 1042,625 Z" />
+    <circle cx="1035" cy="533" r="4.5" fill="#fbb6ce" opacity="0.8" />
+    <path d="M1048,630 Q1055,580 1065,550 Q1068,585 1064,630 Z" />
+    <circle cx="1065" cy="548" r="3.5" fill="#fbb6ce" opacity="0.75" />
+    <path d="M1078,635 Q1088,590 1100,565 Q1098,598 1092,635 Z" />
+    <circle cx="1100" cy="563" r="4" fill="#fbb6ce" opacity="0.7" />
+  </g>
+
+  <!-- Gentle rim lighting along the silhouette crest -->
+  <path d="M1440,640 Q1060,570 600,680 Q260,750 0,720" stroke="#f687b3" stroke-width="1.8" fill="none" opacity="0.6" />
+</svg>
+
