@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react';
 import { RefreshCw } from 'lucide-react';
 import { QuoteCard } from '../components/QuoteCard';
+import { DescribeFeelingSheet } from '../components/DescribeFeelingSheet';
+import { PILL_TEXT } from '../config/ai.js';
 import { moodData, getMoodTheme, allMoods, getMoodMessage } from '../data';
 import type { Mood, Quote, MoodMessage } from '../types';
 
@@ -51,6 +53,8 @@ export function HomePage({
   onOpenSettings,
 }: HomePageProps) {
   const [quoteRotating, setQuoteRotating] = useState(false);
+  const [isFeelingSheetOpen, setIsFeelingSheetOpen] = useState(false);
+
   const [currentMoodMessage, setCurrentMoodMessage] = useState<MoodMessage | null>(() =>
     selectedMood ? getMoodMessage(selectedMood) : null
   );
@@ -74,7 +78,7 @@ export function HomePage({
   const theme = getMoodTheme(selectedMood);
 
   return (
-    <main className="relative z-10 max-w-2xl mx-auto px-4 pt-10 pb-[calc(104px+env(safe-area-inset-bottom,0px))] animate-fade-in">
+    <main className="relative z-10 max-w-2xl mx-auto px-4 pt-10 pb-[calc(112px+env(safe-area-inset-bottom,0px))] animate-fade-in">
       {/* Header */}
       <header className="text-center mb-10">
         <div className="flex items-center justify-center gap-2 mb-3">
@@ -138,17 +142,39 @@ export function HomePage({
         )}
       </header>
 
+      {/* Describe-how-you-feel pill */}
+      <div className="flex justify-center mb-5">
+        <button
+          id="describe-feeling-pill"
+          type="button"
+          onClick={() => setIsFeelingSheetOpen(true)}
+          className="rounded-full border px-3.5 py-1.5 text-[11.5px] sm:text-xs font-light whitespace-nowrap
+                     transition-all duration-300 hover:scale-[1.02] active:scale-95 cursor-pointer
+                     focus:outline-none focus:ring-2 focus:ring-white/80"
+          style={{
+            backgroundColor: 'var(--theme-card-bg)',
+            borderColor: 'var(--theme-card-border)',
+            boxShadow: 'var(--theme-card-shadow)',
+            color: 'var(--theme-quote-text)',
+            backdropFilter: 'blur(14px)',
+            WebkitBackdropFilter: 'blur(14px)',
+          }}
+        >
+          {PILL_TEXT}
+        </button>
+      </div>
+
       {/* Mood Check-in */}
       <section aria-labelledby="mood-heading" className="mb-8">
         <div
-          className="card p-6 transition-all duration-500"
+          className="card mood-card transition-all duration-500"
           style={{
             backgroundColor: theme.cardBg,
             borderColor: theme.cardBorder,
             boxShadow: theme.cardShadow,
           }}
         >
-          <div className="flex items-center justify-between mb-4">
+          <div className="flex items-center justify-between mood-card-header">
             <p
               id="mood-heading"
               className="label-small transition-colors duration-500"
@@ -168,7 +194,7 @@ export function HomePage({
               </button>
             )}
           </div>
-          <div className="flex flex-wrap justify-center gap-2">
+          <div className="mood-chips-grid">
             {moods.map((mood) => {
               const info = moodData[mood];
               const isActive = selectedMood === mood;
@@ -320,6 +346,11 @@ export function HomePage({
           mood={selectedMood}
         />
       </section>
+      <DescribeFeelingSheet
+        isOpen={isFeelingSheetOpen}
+        onClose={() => setIsFeelingSheetOpen(false)}
+        userName={userName}
+      />
     </main>
   );
 }

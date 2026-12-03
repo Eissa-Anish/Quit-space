@@ -162,7 +162,7 @@ export function JournalPage({
   const maxChars = 2000;
 
   return (
-    <main className="max-w-2xl mx-auto px-4 pt-10 pb-[calc(104px+env(safe-area-inset-bottom,0px))] animate-fade-in">
+    <main className="max-w-2xl mx-auto px-4 pt-10 pb-[calc(112px+env(safe-area-inset-bottom,0px))] animate-fade-in">
       {/* Header */}
       <header className="mb-8">
         <h1
